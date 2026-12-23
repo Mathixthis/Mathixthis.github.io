@@ -13,6 +13,9 @@
   <link rel="alternate" hreflang="en" href="en/">
 </head>
 <body>
+  <!-- Pour les visiteurs non francophones (dont l'équipe de Riot) : caché si le navigateur est en français. -->
+  <p class="bandeau-en" id="bandeau-en" lang="en">Nextround is available in English: <a href="en/" hreflang="en">English website</a> <a href="demo/?lang=en" hreflang="en">Live demo</a></p>
+  <script>if (/^fr/i.test(navigator.language)) document.getElementById('bandeau-en').hidden = true;</script>
   <header class="haut">
     <a class="marque" href="./"><img src="logo.svg" alt="" width="40" height="40"><span><b>NEXT</b>ROUND</span></a>
     <nav><a href="#fonctions">Fonctions</a><a href="#communaute">Discord</a><a href="#faq">FAQ</a><a href="demo/?lang=fr">Démo</a><a class="langue" href="en/" hreflang="en" lang="en">EN</a></nav>
